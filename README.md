@@ -18,6 +18,10 @@ Sign in to the correct tenant, then provide the target resource ID, expected
 CIDR and Azure region, and all subscriptions to scan. Use your own values
 locally; do not commit real environment identifiers.
 
+> **Authentication tip:** For Custom IP Prefix decommissioning, consider using
+> a service principal or a user account with no group memberships. This may
+> help avoid a known issue with this operation.
+
 ```powershell
 az login --tenant '<tenant-id>'
 
